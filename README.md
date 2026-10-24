@@ -28,6 +28,22 @@
 * 🔄 CI/CD pipelines
 * ☸️ Kubernetes and container orchestration
 
+### 🎓 DevOps Study Progress
+
+| # | Module | Status |
+|:-:|--------|:------:|
+| 01 | Linux Fundamentals | ✅ Completed |
+| 02 | Scripting with Bash | ✅ Completed |
+| 03 | Git & Version Control | 🔄 In Progress |
+| 04 | Networking: How the Internet Works | 🔄 In Progress |
+| 05 | Containers and Docker | 🔄 In Progress |
+| 06 | AWS Like a Pro | 🔄 In Progress |
+| 07 | Terraform and Infrastructure as Code | 🔄 In Progress |
+| 08 | CI/CD (GitHub Actions) | 🔄 In Progress |
+| 09 | Kubernetes: Container Orchestration | 🔄 In Progress |
+| 10 | Projects | 🔄 In Progress |
+
+
 ### 🛠️ Technologies & Tools
 
 **Professional Experience**
@@ -56,6 +72,7 @@
   </a>
 </p>
 
+
 **Currently Learning & Exploring**
 
 <p align="left">
@@ -73,11 +90,15 @@
   </a>
   <a href="https://developer.hashicorp.com/terraform" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform" width="40" height="40"/>
+  </a> 
+  <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> 
+    <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> 
   </a>
   <a href="https://kubernetes.io/" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" height="40"/>
   </a>
 </p>
+
 
 ### 🤝 Connect With Me
 
