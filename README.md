@@ -34,7 +34,7 @@
 |:-:|--------|:------:|
 | 01 | Linux Fundamentals | ✅ Completed |
 | 02 | Scripting with Bash | ✅ Completed |
-| 03 | Git & Version Control | 🔄 In Progress |
+| 03 | Git & Version Control | ✅ Completed |
 | 04 | Networking: How the Internet Works | 🔄 In Progress |
 | 05 | Containers and Docker | 🔄 In Progress |
 | 06 | AWS Like a Pro | 🔄 In Progress |
