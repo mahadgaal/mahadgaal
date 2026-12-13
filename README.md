@@ -36,7 +36,7 @@
 | 02 | Scripting with Bash | ✅ Completed |
 | 03 | Git & Version Control | ✅ Completed |
 | 04 | Networking: How the Internet Works | ✅ Completed |
-| 05 | Containers and Docker | 🔄 In Progress |
+| 05 | Containers and Docker | ✅ Completed |
 | 06 | AWS Like a Pro | 🔄 In Progress |
 | 07 | Terraform and Infrastructure as Code | 🔄 In Progress |
 | 08 | CI/CD (GitHub Actions) | 🔄 In Progress |
