@@ -22,15 +22,15 @@ I've spent 6+ years debugging production networks and edge traffic for enterpris
 
 | # | Module | Status | Proof of work |
 |---|--------|--------|---------------|
-| 01 | Linux Fundamentals | ✅ Completed | [devops-learning-linux](https://github.com/mahadgaal/devops-learning-linux) |
-| 02 | Scripting with Bash | ✅ Completed | [devops-learning-bash](https://github.com/mahadgaal/devops-learning-bash) |
+| 01 | Linux  | ✅ Completed | [devops-learning-linux](https://github.com/mahadgaal/devops-learning-linux) |
+| 02 | Bash Scripting | ✅ Completed | [devops-learning-bash](https://github.com/mahadgaal/devops-learning-bash) |
 | 03 | Git & Version Control | ✅ Completed | [devops-learning-git](https://github.com/mahadgaal/devops-learning-git) |
 | 04 | Networking: How the Internet Works | ✅ Completed | [devops-learning-networking](https://github.com/mahadgaal/devops-learning-networking) |
-| 05 | Containers and Docker | ✅ Completed | [devops-learning-docker](https://github.com/mahadgaal/devops-learning-docker) |
-| 06 | AWS Like a Pro | 🔄 In progress | Coming soon |
+| 05 | Docker | ✅ Completed | [devops-learning-docker](https://github.com/mahadgaal/devops-learning-docker) |
+| 06 | AWS | 🔄 In progress | Coming soon |
 | 07 | Terraform and Infrastructure as Code | 🔄 In progress | Coming soon |
 | 08 | CI/CD (GitHub Actions) | 🔄 In progress | Coming soon |
-| 09 | Kubernetes: Container Orchestration | 🔄 In progress | Coming soon |
+| 09 | Kubernetes | 🔄 In progress | Coming soon |
 | 10 | Projects | 🔄 In progress | Coming soon |
 
 ## 🧰 Tools
