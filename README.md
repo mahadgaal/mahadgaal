@@ -26,7 +26,7 @@ I've spent 6+ years debugging production networks and edge traffic for enterpris
 | 02 | Scripting with Bash | ✅ Completed | [devops-learning-bash](https://github.com/mahadgaal/devops-learning-bash) |
 | 03 | Git & Version Control | ✅ Completed | [devops-learning-git](https://github.com/mahadgaal/devops-learning-git) |
 | 04 | Networking: How the Internet Works | ✅ Completed | [devops-learning-networking](https://github.com/mahadgaal/devops-learning-networking) |
-| 05 | Containers and Docker | ✅ Completed | [docker-learning](https://github.com/mahadgaal/docker-learning) |
+| 05 | Containers and Docker | ✅ Completed | [devops-learning-docker](https://github.com/mahadgaal/devops-learning-docker) |
 | 06 | AWS Like a Pro | 🔄 In progress | Coming soon |
 | 07 | Terraform and Infrastructure as Code | 🔄 In progress | Coming soon |
 | 08 | CI/CD (GitHub Actions) | 🔄 In progress | Coming soon |
