@@ -24,7 +24,7 @@ I've spent 6+ years debugging production networks and edge traffic for enterpris
 |---|--------|--------|---------------|
 | 01 | Linux Fundamentals | ✅ Completed | [devops-learning-linux](https://github.com/mahadgaal/devops-learning-linux) |
 | 02 | Scripting with Bash | ✅ Completed | [devops-learning-bash](https://github.com/mahadgaal/devops-learning-bash) |
-| 03 | Git & Version Control | ✅ Completed | [git-labs](https://github.com/mahadgaal/git-labs) |
+| 03 | Git & Version Control | ✅ Completed | [devops-learning-git](https://github.com/mahadgaal/devops-learning-git) |
 | 04 | Networking: How the Internet Works | ✅ Completed | [devops-learning-networking](https://github.com/mahadgaal/devops-learning-networking) |
 | 05 | Containers and Docker | ✅ Completed | [docker-learning](https://github.com/mahadgaal/docker-learning) |
 | 06 | AWS Like a Pro | 🔄 In progress | Coming soon |
